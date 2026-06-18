@@ -1,0 +1,4 @@
+python-barcode>=0.15.0
+Pillow>=10.0.0
+matplotlib>=3.8.0
+reportlab>=4.2.0
